@@ -346,39 +346,6 @@ export default function SpeechToSpeech() {
                     </p>
                   ) : (
                     state.speechTranscripts.map((transcript) => (
-                      <motion.div
-                        key={transcript.id}
-                        className="bg-slate-700/30 rounded-lg p-4 border border-slate-600/20"
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                      >
-                        <div className="flex items-center justify-between mb-2">
-                          <h3 className="font-semibold text-sm text-white">{transcript.name}</h3>
-                          <button
-                            onClick={() => handleDeleteTranscript(transcript.id)}
-                            className="text-red-400 hover:text-red-300 text-xs"
-                            title="Delete Call"
-                          >
-                            Delete
-                          </button>
-                        </div>
-                        
-                        <div className="flex items-center justify-between text-xs text-gray-400 mb-2">
-                          <span>{new Date(transcript.timestamp).toLocaleDateString()}</span>
-                          <span className="text-blue-400 capitalize">
-                            {transcript.emotion || 'neutral'}
-                          </span>
-                        </div>
-                        
-                        <p className="text-gray-300 text-sm leading-relaxed line-clamp-3">
-                          {transcript.content}
-                        </p>
-                      </motion.div>
-                    ))
-                  )}
-                </motion.div>
-              )}
-            </AnimatePresence>
           </motion.div>
         </div>
       </div>
