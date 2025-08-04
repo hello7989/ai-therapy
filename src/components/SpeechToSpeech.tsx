@@ -346,6 +346,14 @@ export default function SpeechToSpeech() {
                     </p>
                   ) : (
                     state.speechTranscripts.map((transcript) => (
+                      <div key={transcript.id}>
+                        {/* Transcript content would go here */}
+                      </div>
+                    ))
+                  )}
+                </motion.div>
+              )}
+            </AnimatePresence>
           </motion.div>
         </div>
       </div>
