@@ -275,39 +275,6 @@ export default function SpeechToSpeech() {
                 </motion.button>
               </div>
 
-              {/* Live Transcript Display */}
-              {(currentTranscript || isRecording || loading) && (
-                <motion.div
-                  className="bg-slate-700/30 rounded-xl p-6 border border-slate-600/30"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                >
-                  <h3 className="text-lg font-semibold mb-4 text-blue-300">Live Transcript</h3>
-                  <div className="min-h-[80px] text-gray-200 leading-relaxed">
-                    {isRecording && (
-                      <span className="text-blue-400">🎤 Listening...</span>
-                    )}
-                    {loading && (
-                      <span className="text-purple-400">🤖 AI is thinking...</span>
-                    )}
-                    {currentTranscript && (
-                      <p>{currentTranscript}</p>
-                    )}
-                  </div>
-                </motion.div>
-              )}
-
-              {/* AI Reply */}
-              {aiReply && (
-                <motion.div
-                  className="mt-4 bg-slate-700/30 rounded-xl p-6 border border-slate-600/30"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                >
-                  <h3 className="text-lg font-semibold mb-4 text-green-300">AI Response</h3>
-                  <p className="text-gray-200 leading-relaxed">{aiReply}</p>
-                </motion.div>
-              )}
             </motion.div>
           </div>
 
